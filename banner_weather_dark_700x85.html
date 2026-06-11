@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Weather 7일간 날씨 예보 — 700×70</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    .banner {
+      position: relative;
+      width: 700px;
+      height: 85px;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 28px;
+      gap: 14px;
+      background: linear-gradient(135deg, #1c1c1c 0%, #2a1f2d 60%, #1a1a2e 100%);
+    }
+
+    .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #FF4F7B;
+      flex-shrink: 0;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .news-text {
+      font-size: 50px; font-weight: 900;
+      color: #FF4F7B;
+      letter-spacing: -1px;
+      line-height: 1;
+    }
+
+    .divider {
+      width: 1px; height: 38px;
+      background: rgba(255,255,255,0.18);
+    }
+
+    .sub-text {
+      font-size: 40px; font-weight: 600;
+      color: rgba(255,255,255,0.72);
+      letter-spacing: -0.3px;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <span class="dot"></span>
+    <span class="news-text">Weather</span>
+    <div class="divider"></div>
+    <span class="sub-text">7일간 날씨 예보</span>
+  </div>
+</body>
+</html>
